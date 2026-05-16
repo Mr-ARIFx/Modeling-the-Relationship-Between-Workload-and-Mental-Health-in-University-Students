@@ -1,4 +1,3 @@
-````markdown
 # Modeling the Relationship Between Workload and Mental Health in University Students
 
 A Data Mining and Information Retrieval (DMIR) mini project developed for the CSE303 course.  
